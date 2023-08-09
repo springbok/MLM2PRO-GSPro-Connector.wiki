@@ -80,7 +80,4 @@ Q -- Exit
 CONNECTOR || Success: {"speed": 33.0, "spin_axis": 15.8, "total_spin": 3042.0, "hla": -3.5, "vla": 22.4, "club_speed": 26.0, "back_spin": 2927, "side_spin": 828}
 ```
 8. You are done, you should now able to play.
-9. The next time you restart the connector all the setting will automatically be loaded from the configuation file.
-
-
-Next: [FAQ](FAQ)
+9. The next time you start the connector all the setting will automatically be loaded from the configuation file.
