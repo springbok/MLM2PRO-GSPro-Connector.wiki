@@ -2,6 +2,7 @@ MLM2PRO-GSPro-Connector is a connector between the [Rapsodo MLM2PRO](https://rap
 
 * [[Requirements]]
 * [[Getting Started]]
-* [[FAQ]]
+* [[Device Management]]
+* [[Menu Options]]
 
 Next: [Requirements](Requirements)

@@ -5,30 +5,20 @@ Please follow these steps carefully to ensure we get you playing GSPro as quickl
 ### A. Install Connector
 1. Download the ZIP file for the [latest release](https://github.com/springbok/MLM2PRO-GSPro-Connector/releases)
 2. Unzip the contents of the ZIP file into a directory of your choosing.
+3. Start the connector by running the MLM2Pro-GSPro-Connector.exe, no need to run it as Administrator.
 
-### B. Create/Update Configuration Files
-The application will create a set of default device config files when you run it for the first time. By default, the iPhone/iPad config files are created using the AirPlay application, and for Android the EasyCast application. If you are happy with the default settings you can skip this step.
-1. Run MLM2Pro-GSPro-Connector.exe which will create the default config files in the appdata directory:
-```
-appdata\
-    device_iphone.json 
-    device_ipad.json
-    device_android.json
-```
-2. Edit the files you want to change and update the 'window_name' property to the window name of your screen mirror application.
-```
-"window_name": "AirPlay"
-```    
-3. Once the config files are updated you can press 'Q' to Quit the application. When you restart the application it will load the new settings.
+### B. Devices
+The application keeps all device specific settings in device configuration files stored in the 'appdata' sub-directory. When you run the application for the first time, 
+by default, the iPhone and iPad config files are created using the AirPlay screen mirror application, and for Android the EasyCast application.
 
-For more information about the application config files see the [[Configuration Files]] section.
+If you are want to add devices or use a different screen mirror app please see [[Device Management]]
 
 ### C. Start Rapsodo MLM2PRO Application
 
 1. Open the Rapsodo MLM2PRO app on your device.
 2. Connect to your Launch Monitor.
 3. Select Simulation --> Rapsodo Range. 
-4. If using a phone, show all metrics by clicking on the arrow(<) next to "Ball Speed".
+4. If you are using a phone, show all metrics by clicking on the arrow(<) next to "Ball Speed".
 5. Mirror you device's screen to your PC so the Rapsodo Simulation Screen is shown.
 
 ### D. GSPro Connect
@@ -37,7 +27,7 @@ For more information about the application config files see the [[Configuration 
 2. To test you can go to Range or Local Match.
 
 ### E. Set Region of Interest(ROI's)
-The connector uses the screen mirror image of the Rapsodo Range to extract the required data, which it then sends to GSPro. As part of the initial setup you will need to specifiy the coordinates of each metric.
+The connector uses the screen mirror image of the Rapsodo Range to extract the required metrics, which it then sends to GSPro. As part of the initial setup you will need to specifiy the coordinates of each metric.
 
 1. Start the connector if it's not already running, select the device from the device list:
 ```
@@ -80,4 +70,5 @@ Q -- Exit
 CONNECTOR || Success: {"speed": 33.0, "spin_axis": 15.8, "total_spin": 3042.0, "hla": -3.5, "vla": 22.4, "club_speed": 26.0, "back_spin": 2927, "side_spin": 828}
 ```
 8. You are done, you should now able to play.
-9. The next time you start the connector all the setting will automatically be loaded from the configuation file.
+9. The next time you start the connector all the setting will automatically be loaded from the device configuation file. You will need to do the above for each device you want to use.
+10. **Please note: the screen mirror app must not be minimized, if it is, the application will automatically restore it.**
