@@ -1,5 +1,9 @@
 Please follow these steps carefully to ensure we get you playing GSPro as quickly as possible.
 
+## Quick Start
+
+Either follow the steps below or you can watch a short installation & setup video [here](https://www.youtube.com/watch?v=zIqcbsEn4VM)
+
 ## Steps:
 
 ### A. Install Connector
