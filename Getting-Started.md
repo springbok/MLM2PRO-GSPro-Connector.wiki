@@ -11,7 +11,7 @@ Please follow these steps carefully to ensure we get you playing GSPro as quickl
 The application keeps all device specific settings in device configuration files stored in the 'appdata' sub-directory. When you run the application for the first time, 
 by default, the iPhone and iPad config files are created using the AirPlay screen mirror application, and for Android the EasyCast application.
 
-If you are want to add devices or use a different screen mirror app please see [[Device Management]]
+If you want to add new devices or use a different screen mirror app please see [[Device Management]]
 
 ### C. Start Rapsodo MLM2PRO Application
 
@@ -24,7 +24,7 @@ If you are want to add devices or use a different screen mirror app please see [
 ### D. GSPro Connect
 
 1. Open GSPRO and GSPRO Connect Open API window.
-2. To test you can go to Range or Local Match.
+2. To test the connector is working correctly you can go to the Range within GSPro.
 
 ### E. Set Region of Interest(ROI's)
 The connector uses the screen mirror image of the Rapsodo Range to extract the required metrics, which it then sends to GSPro. As part of the initial setup you will need to specifiy the coordinates of each metric.
