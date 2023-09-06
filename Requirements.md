@@ -17,4 +17,4 @@ Install one of these options:
 2. [Screen Copy via USB(SCRCPY)](https://github.com/Genymobile/scrcpy) \
 Requires enabling of USB debugging mode in [Developer options](https://developer.android.com/studio/debug/dev-options).
 
-Next: [Getting Started](Getting-Started)
+Next: [Installation](Installation)
