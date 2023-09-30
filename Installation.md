@@ -1,5 +1,10 @@
 For a short installation & setup video you can go [here](https://youtu.be/9mhtPu8xs0s)
 
+For a video on how to setup the Exputt with the connector you can go [here](https://www.youtube.com/watch?v=dV0CH2Vy0Y0)
+
+For a video on how to setup Webcam putting with the connector you can go [here](https://www.youtube.com/watch?v=6YxTzUPReB0)
+
+
 ### Install Connector
 1. Download the ZIP file for the [latest release](https://github.com/springbok/MLM2PRO-GSPro-Connector/releases)
 2. Unzip the contents of the ZIP file into a directory of your choosing.

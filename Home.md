@@ -7,5 +7,6 @@ Please follow these steps carefully to ensure we get you playing GSPro as quickl
 * [[Devices]]
 * [[Select Device]]
 * [[ROIs]]
+* [[Putting]]
 
 Next: [Requirements](Requirements)
