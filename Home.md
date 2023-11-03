@@ -8,5 +8,6 @@ Please follow these steps carefully to ensure we get you playing GSPro as quickl
 * [[Select Device]]
 * [[ROIs]]
 * [[Putting]]
+* [[Mevo+]]
 
 Next: [Requirements](Requirements)
