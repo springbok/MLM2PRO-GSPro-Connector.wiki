@@ -24,8 +24,7 @@ Click the Device button then select the new device name you just added.  Click t
 Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.
 
 You can set the default OCR device on this connector's Settings page:
-![image](https://github.com/user-attachments/assets/ab9d919a-f215-431f-9826-4f30a785acfb)
-
+![image](https://github.com/user-attachments/assets/a142cf82-e38f-48f1-8e24-90647662271d)
 
 ## Option 2 ROIs setting:
 Under the Devices tab, click New to create a new device and in the Window Title box, enter Multi View.
@@ -52,5 +51,4 @@ Click Verify and confirm all the numbers were read correctly.  Click Save and cl
 
 You can set the default OCR device on this connector's Settings page:
 
-![image](https://github.com/user-attachments/assets/1663d6f3-841d-4605-a38a-52921119d76a)
-
+![image](https://github.com/user-attachments/assets/7bef5266-34b3-414a-a35a-7ab9a22650d7)
