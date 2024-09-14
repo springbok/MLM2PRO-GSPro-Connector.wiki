@@ -30,13 +30,8 @@ In the window that appears, select the 4th icon to see the shot metrics
 ![image](https://github.com/user-attachments/assets/173367c5-b4e7-458a-93d2-39c9d4c775b0)
 
 Initially this screen may appear with all dashes instead of numbers.  Take another shot or select a shot from a previous session before setting ROI boxes.
-Click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
+In this connector, click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
 
 ![uneekor multiview numbers rois](https://github.com/user-attachments/assets/cc0e8d85-59db-48fc-81d1-c8499fffae47)
-
-
-Click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
-
-![uneekor numbers rois](https://github.com/user-attachments/assets/56f64832-104d-4a75-94ff-4637363b1e28)
 
 Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.
