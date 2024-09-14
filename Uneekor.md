@@ -1,5 +1,5 @@
 This connector also supports the Uneekor software, using the OCR (screen capture) method.
-There are two main choices here, but using the included View software that comes with your unit.
+There are two main choices here, using the included View software that comes with your unit.
 1. Within the View application, there's a Numbers tab which displays all the shot metrics
 2. You can launch a Multi View window which will display the Numbers screen in its own window.  Choosing this option allows this connector to continue watching the shot metrics while you still have access to all other areas of the View application (such as club impact video and any swing cameras)
 
