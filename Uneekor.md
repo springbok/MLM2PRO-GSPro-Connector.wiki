@@ -1,1 +1,16 @@
-start here
+This connector also supports the Uneekor software, using the OCR (screen capture) method.
+There are two main choices here, but using the included View software that comes with your unit.
+1. Within the View application, there's a Numbers tab which displays all the shot metrics
+2. You can launch a Multi View window which will display the Numbers screen in its own window.  Choosing this option allows this connector to continue watching the shot metrics while you still have access to all other areas of the View application (such as club impact video and any swing cameras)
+
+Start by launching the Uneekor Launcher, then launch the View application.  Select the user and session.  You can hit cancel on the Session screen if you don't need to create a new session.  Take your first shot, and confirm all the shot metrics appear on the Numbers page.
+
+Under this connector's Gear icon (Settings), select Uneekor Eye Mini/Lite
+![image](https://github.com/user-attachments/assets/b0a24248-115d-4599-b13d-3f8fce3794c7)
+
+Option 1 ROIs setting:
+Under the Devices tab, create a new device and in the Window Title box, enter View.
+In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name
+You will be asked to restart the connector.
+When it restarts, click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
+![uneekor numbers rois](https://github.com/user-attachments/assets/56f64832-104d-4a75-94ff-4637363b1e28)
