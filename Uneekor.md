@@ -44,4 +44,4 @@ In this connector, click the Device button then select the new device name you j
 
 ![uneekor multiview numbers rois](https://github.com/user-attachments/assets/cc0e8d85-59db-48fc-81d1-c8499fffae47)
 
-Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.
+Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.  You can now keep using the View application and this connector will stay connected to the Multi View window
