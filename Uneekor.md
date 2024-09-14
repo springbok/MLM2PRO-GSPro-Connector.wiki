@@ -7,10 +7,10 @@ Start by launching the Uneekor Launcher, then launch the View application.  Sele
 
 Under this connector's Gear icon (Settings), select Uneekor Eye Mini/Lite
 ![image](https://github.com/user-attachments/assets/b0a24248-115d-4599-b13d-3f8fce3794c7)
+You will be asked to restart the connector.
 
 Option 1 ROIs setting:
 Under the Devices tab, create a new device and in the Window Title box, enter View.
-In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name
-You will be asked to restart the connector.
-When it restarts, click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
+In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name.  Click save and close.
+Click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
 ![uneekor numbers rois](https://github.com/user-attachments/assets/56f64832-104d-4a75-94ff-4637363b1e28)
