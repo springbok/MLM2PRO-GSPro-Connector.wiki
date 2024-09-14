@@ -10,7 +10,7 @@ Under this connector's Gear icon (Settings), select Uneekor Eye Mini/Lite
 You will be asked to restart the connector.
 
 ## Option 1 ROIs setting:
-Under the Devices tab, create a new device and in the Window Title box, enter View.
+Under the Devices tab, click New to create a new device and in the Window Title box, enter View.
 In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name.  Click save and close.
 
 ![image](https://github.com/user-attachments/assets/66b159df-9640-4214-962c-6913e0a8cb40)
@@ -24,7 +24,7 @@ Click the Device button then select the new device name you just added.  Click t
 Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.
 
 ## Option 2 ROIs setting:
-Under the Devices tab, create a new device and in the Window Title box, enter Multi View.
+Under the Devices tab, click New to create a new device and in the Window Title box, enter Multi View.
 In the Name box, enter a name such as MultiView.  There can be no spaces or hyphens in this name.  Click save and close.
 
 ![image](https://github.com/user-attachments/assets/cfc40773-045a-46f1-bfd0-e89779c9976d)
