@@ -9,7 +9,7 @@ Under this connector's Gear icon (Settings), select Uneekor Eye Mini/Lite
 ![image](https://github.com/user-attachments/assets/b0a24248-115d-4599-b13d-3f8fce3794c7)
 You will be asked to restart the connector.
 
-## Option 1 ROIs setting:
+## Option 1 ROIs setting (Numbers screen):
 Under the Devices tab, click New to create a new device and in the Window Title box, enter View.
 In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name.  Click save and close.
 
@@ -26,7 +26,7 @@ Click Verify and confirm all the numbers were read correctly.  Click Save and cl
 You can set the default OCR device on this connector's Settings page:
 ![image](https://github.com/user-attachments/assets/a142cf82-e38f-48f1-8e24-90647662271d)
 
-## Option 2 ROIs setting:
+## Option 2 ROIs setting (Multi View):
 Under the Devices tab, click New to create a new device and in the Window Title box, enter Multi View.
 In the Name box, enter a name such as MultiView.  There can be no spaces or hyphens in this name.  Click save and close.
 
