@@ -1,3 +1,5 @@
+### _**Requires connector version 1.04.10 or later**_
+
 This connector also supports the Uneekor software, using the OCR (screen capture) method.
 There are two main options here, using the included View software that comes with your unit.
 1. Within the View application, there's a Numbers tab which displays all the shot metrics
