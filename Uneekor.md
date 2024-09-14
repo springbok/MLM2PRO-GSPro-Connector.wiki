@@ -12,6 +12,11 @@ You will be asked to restart the connector.
 ## Option 1 ROIs setting:
 Under the Devices tab, create a new device and in the Window Title box, enter View.
 In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name.  Click save and close.
+
+![image](https://github.com/user-attachments/assets/66b159df-9640-4214-962c-6913e0a8cb40)
+
+You can leave the Mirror Application Path blank.  I find View takes too long to launch for this option to be useful
+
 Click the Device button then select the new device name you just added.  Click the ROIs button to set all the boxes as shown
 
 ![uneekor numbers rois](https://github.com/user-attachments/assets/56f64832-104d-4a75-94ff-4637363b1e28)
@@ -21,6 +26,11 @@ Click Verify and confirm all the numbers were read correctly.  Click Save and cl
 ## Option 2 ROIs setting:
 Under the Devices tab, create a new device and in the Window Title box, enter Multi View.
 In the Name box, enter a name such as MultiView.  There can be no spaces or hyphens in this name.  Click save and close.
+
+![image](https://github.com/user-attachments/assets/cfc40773-045a-46f1-bfd0-e89779c9976d)
+
+You can leave the Mirror Application Path blank.  I find View takes too long to launch for this option to be useful
+
 In the View SW, click the multi view button (shown as dark gray here, with the arrow pointing up and to the right)
 
 ![image](https://github.com/user-attachments/assets/04de4f09-cefb-48d0-84d1-e8ed7233961e)
