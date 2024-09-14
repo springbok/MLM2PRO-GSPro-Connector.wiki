@@ -21,11 +21,12 @@ Click Verify and confirm all the numbers were read correctly.  Click Save and cl
 ## Option 2 ROIs setting:
 Under the Devices tab, create a new device and in the Window Title box, enter Multi View.
 In the Name box, enter a name such as MultiView.  There can be no spaces or hyphens in this name.  Click save and close.
-In the View SW, click the multi view button (with the arrow pointing up and to the right)
+In the View SW, click the multi view button (shown as dark gray here, with the arrow pointing up and to the right)
 
 ![image](https://github.com/user-attachments/assets/04de4f09-cefb-48d0-84d1-e8ed7233961e)
 
 In the window that appears, select the 4th icon to see the shot metrics
+
 ![image](https://github.com/user-attachments/assets/173367c5-b4e7-458a-93d2-39c9d4c775b0)
 
 Initially this screen may appear with all dashes instead of numbers.  Take another shot or select a shot from a previous session before setting ROI boxes.
