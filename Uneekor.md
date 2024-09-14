@@ -23,6 +23,10 @@ Click the Device button then select the new device name you just added.  Click t
 
 Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.
 
+You can set the default OCR device on this connector's Settings page:
+![image](https://github.com/user-attachments/assets/ab9d919a-f215-431f-9826-4f30a785acfb)
+
+
 ## Option 2 ROIs setting:
 Under the Devices tab, click New to create a new device and in the Window Title box, enter Multi View.
 In the Name box, enter a name such as MultiView.  There can be no spaces or hyphens in this name.  Click save and close.
@@ -45,3 +49,7 @@ In this connector, click the Device button then select the new device name you j
 ![uneekor multiview numbers rois](https://github.com/user-attachments/assets/cc0e8d85-59db-48fc-81d1-c8499fffae47)
 
 Click Verify and confirm all the numbers were read correctly.  Click Save and close.  The click Select on the Device Name screen to use your newly created device ROI profile.  You can now keep using the View application and this connector will stay connected to the Multi View window
+
+You can set the default OCR device on this connector's Settings page:
+![image](https://github.com/user-attachments/assets/1663d6f3-841d-4605-a38a-52921119d76a)
+
