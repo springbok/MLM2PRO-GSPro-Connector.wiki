@@ -12,7 +12,7 @@ Under this connector's Gear icon (Settings), select Uneekor Eye Mini/Lite
 You will be asked to restart the connector.
 
 ## Option 1 ROIs setting (Numbers screen):
-Under the Devices tab, click New to create a new device and in the Window Title box, enter View.
+Click the Devices icon on the toolbar (phone icon), then click New to create a new device and in the Window Title box, enter View.
 In the Name box, enter a name such as ViewFullScreen.  There can be no spaces or hyphens in this name.  Click save and close.
 
 ![image](https://github.com/user-attachments/assets/66b159df-9640-4214-962c-6913e0a8cb40)
